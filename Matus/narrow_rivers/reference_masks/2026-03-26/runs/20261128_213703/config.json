@@ -1,0 +1,19 @@
+{
+ "script": "select_cells.py",
+ "date": "2026-03-26",
+ "keep_frac": 0.0,
+ "max_unsure": 0.15,
+ "correction_east_m": 0.0,
+ "correction_north_m": 0.0,
+ "uncertainty_e_m": 50.0,
+ "uncertainty_n_m": 50.0,
+ "r_i2_raw": 0.5856,
+ "r_i2_corrected": 0.5856,
+ "base": "2026-03-26_base_water.tif",
+ "base_variant": "rf + channel rule",
+ "cloud_polygons": 0,
+ "cloudy_cells": 0,
+ "candidates_in_cloud": 0,
+ "candidates": 1209,
+ "usable": 1100
+}

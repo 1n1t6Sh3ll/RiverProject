@@ -1,0 +1,31 @@
+{
+ "date": "2023-10-04",
+ "landsat_scene_id": "LC80690152023277LGN00",
+ "landsat_product_id": "LC08_L2SP_069015_20231004_20231011_02_T1",
+ "landsat_acquired_utc": "2023-10-04 21:13:08",
+ "viirs_satellite": "Suomi NPP",
+ "viirs_granule": "npp_t2156572",
+ "viirs_start_utc": "2023-10-04 21:56:57",
+ "viirs_gap_min": 44.3,
+ "viirs_vza": 10.2,
+ "viirs_files": [
+  "SVI01_npp_d20231004_t2156572_e2158213_b61851_c20231004234232332000_oeac_ops.h5",
+  "SVI02_npp_d20231004_t2156572_e2158213_b61851_c20231004234235130000_oeac_ops.h5",
+  "SVI03_npp_d20231004_t2156572_e2158213_b61851_c20231004234237955000_oeac_ops.h5",
+  "SVI04_npp_d20231004_t2156572_e2158213_b61851_c20231004234240806000_oeac_ops.h5",
+  "SVI05_npp_d20231004_t2156572_e2158213_b61851_c20231004234243732000_oeac_ops.h5"
+ ],
+ "s2_on_disk": true,
+ "s2_product_ids": [
+  "S2A_MSIL2A_20231004T213531_N0509_R086_T05WPM_20231005T002458",
+  "S2A_MSIL2A_20231004T213531_N0509_R086_T06WVS_20231005T002458"
+ ],
+ "s2_tiles": [
+  "T05WPM",
+  "T06WVS"
+ ],
+ "s2_acquired_utc": "2023-10-04 21:37:27",
+ "s2_gap_landsat_h": 0.41,
+ "s2_gap_viirs_h": -0.32,
+ "s2_cloud_shadow_box_pct": 0
+}

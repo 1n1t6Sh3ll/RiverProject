@@ -1,0 +1,29 @@
+{
+ "exp": "exp02_oct+june",
+ "arch": "unet",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "date": [
+  "2023-10-04",
+  "2024-06-22"
+ ],
+ "done_from": "2023-10-04",
+ "split_from": "2023-10-04",
+ "note": "October + June together; June uses October done areas; same test blocks as exp01",
+ "epochs": 1500,
+ "lr": 0.002,
+ "width": 16,
+ "block": 4,
+ "max_unsure": 0.15,
+ "predict_dates": [
+  "2023-04-19",
+  "2024-04-21"
+ ],
+ "overwrite": false,
+ "seed": 1
+}

@@ -24,6 +24,8 @@ Outputs (in reference_masks/<date>/):
   base_variant.txt                    where the base came from
   overrides/overrides_<date>.shp      empty polygon layer, field class_id
   done/done_<date>.shp                empty polygon layer: draw around finished cells
+  exclude/exclude_<date>.shp          empty polygon layer: cells to leave out of training
+                                      (cloud, broken RF), added 2026-11-23
 
 Run from Matus/:
     .venv\\Scripts\\python.exe narrow_rivers\\reference_masks\\make_base.py --date 2024-06-22 --variant s2_ndwi010_k1
@@ -40,6 +42,7 @@ sys.path.insert(0, PATCHES)
 import build_patches as B          # _empty_shapefile, _labels_qml
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), "classify"))
 import extract_samples as EX       # label_rasters (read-only)
+import make_fractions as MF        # _read_dbf (read-only)
 
 WATER, ICE, SNOW, LAND, UNSURE = 1, 2, 3, 4, 9
 CLASSES = (WATER, ICE, SNOW, LAND)
@@ -104,9 +107,12 @@ def main(date, variant, channel, rf_dir="rf"):
         origin = (f"rf + channel rule\nfrom {os.path.relpath(src, HERE)}, channel "
                   f"{os.path.basename(channel)}")
 
-    # hand labels win
-    y, _, _ = EX.label_rasters(os.path.join(patch, "labels", f"labels_{date}.shp"),
-                               base.shape, profile["transform"])
+    # hand labels win (an empty label layer = no hand labels on this date)
+    lab_shp = os.path.join(patch, "labels", f"labels_{date}.shp")
+    if os.path.exists(lab_shp) and MF._read_dbf(lab_shp[:-4] + ".dbf"):
+        y, _, _ = EX.label_rasters(lab_shp, base.shape, profile["transform"])
+    else:
+        y = np.zeros(base.shape, np.uint8)
     changed = 0
     for cls in CLASSES:
         changed += int(((y == cls) & (base != cls)).sum())
@@ -130,6 +136,11 @@ def main(date, variant, channel, rf_dir="rf"):
                 "class_id: 1 water, 2 ice, 3 snow, 4 land")
     empty_layer(os.path.join(out_dir, "done", f"done_{date}.shp"),
                 "draw around cells you have finished; class_id can be anything")
+    empty_layer(os.path.join(out_dir, "exclude", f"exclude_{date}.shp"),
+                "cells to leave out of training (cloud, broken RF); class_id can be anything")
+    if not variant:      # frozen dates: loose polygons that copy the summer channel
+        empty_layer(os.path.join(out_dir, "overrides", f"june_channel_{date}.shp"),
+                    "class_id 1 water / 2 ice, applied ONLY to summer-water px inside")
 
 
 if __name__ == "__main__":

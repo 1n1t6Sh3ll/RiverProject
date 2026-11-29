@@ -1,0 +1,112 @@
+{
+ "norm": "anchor",
+ "train_on": "all",
+ "eval_dates": [
+  "2023-04-19",
+  "2023-10-04"
+ ],
+ "date": "2024-04-21 + 2023-05-05 + 2026-03-26 + 2024-06-22 + 2023-07-24 + 2024-09-02 + 2026-08-01",
+ "dates": [
+  "2024-04-21",
+  "2023-05-05",
+  "2026-03-26",
+  "2024-06-22",
+  "2023-07-24",
+  "2024-09-02",
+  "2026-08-01"
+ ],
+ "max_unsure": 0.15,
+ "block": 4,
+ "done_from": null,
+ "split_from": "2024-04-21",
+ "targets": "2024-04-21_fractions_375m_2026-11-24_g06.tif + 2023-05-05_fractions_375m_2026-11-24_g06.tif + 2026-03-26_fractions_375m_2026-11-24_g06.tif + 2024-06-22_fractions_375m_2026-11-20.tif + 2023-07-24_fractions_375m_2026-11-24_g06.tif + 2024-09-02_fractions_375m_2026-11-24_g06.tif + 2026-08-01_fractions_375m_2026-11-24_g06.tif",
+ "done_polygons": 0,
+ "checked_cells": 60315,
+ "checked_with_channel": 8833,
+ "checked_pure_land": 51482,
+ "by_date": {
+  "2024-04-21": {
+   "targets": "reference_masks/2024-04-21/final/2024-04-21_fractions_375m_2026-11-24_g06.tif",
+   "train_on": "all",
+   "done_polygons": 0,
+   "checked_cells": 6523,
+   "checked_with_channel": 1691,
+   "checked_pure_land": 4832,
+   "excluded_cells": 0,
+   "of_which_hand_checked": 0
+  },
+  "2023-05-05": {
+   "targets": "reference_masks/2023-05-05/final/2023-05-05_fractions_375m_2026-11-24_g06.tif",
+   "train_on": "all",
+   "done_polygons": 0,
+   "checked_cells": 3786,
+   "checked_with_channel": 1022,
+   "checked_pure_land": 2764,
+   "excluded_cells": 0,
+   "of_which_hand_checked": 0
+  },
+  "2026-03-26": {
+   "targets": "reference_masks/2026-03-26/final/2026-03-26_fractions_375m_2026-11-24_g06.tif",
+   "train_on": "all",
+   "done_polygons": 0,
+   "checked_cells": 10171,
+   "checked_with_channel": 1204,
+   "checked_pure_land": 8967,
+   "excluded_cells": 0,
+   "of_which_hand_checked": 0
+  },
+  "2024-06-22": {
+   "targets": "reference_masks/2024-06-22/final/2024-06-22_fractions_375m_2026-11-20.tif",
+   "train_on": "all",
+   "done_polygons": 1,
+   "checked_cells": 10270,
+   "checked_with_channel": 1231,
+   "checked_pure_land": 9039,
+   "excluded_cells": 0,
+   "of_which_hand_checked": 196
+  },
+  "2023-07-24": {
+   "targets": "reference_masks/2023-07-24/final/2023-07-24_fractions_375m_2026-11-24_g06.tif",
+   "train_on": "all",
+   "done_polygons": 0,
+   "checked_cells": 10022,
+   "checked_with_channel": 984,
+   "checked_pure_land": 9038,
+   "excluded_cells": 0,
+   "of_which_hand_checked": 0
+  },
+  "2024-09-02": {
+   "targets": "reference_masks/2024-09-02/final/2024-09-02_fractions_375m_2026-11-24_g06.tif",
+   "train_on": "all",
+   "done_polygons": 0,
+   "checked_cells": 9736,
+   "checked_with_channel": 1299,
+   "checked_pure_land": 8437,
+   "excluded_cells": 0,
+   "of_which_hand_checked": 0
+  },
+  "2026-08-01": {
+   "targets": "reference_masks/2026-08-01/final/2026-08-01_fractions_375m_2026-11-24_g06.tif",
+   "train_on": "all",
+   "done_polygons": 0,
+   "checked_cells": 9807,
+   "checked_with_channel": 1402,
+   "checked_pure_land": 8405,
+   "excluded_cells": 0,
+   "of_which_hand_checked": 0
+  }
+ },
+ "blind": {
+  "2023-04-19": {
+   "targets": "reference_masks/2023-04-19/final/2023-04-19_fractions_375m_2026-11-24.tif",
+   "done_polygons": 0,
+   "checked_cells": 0
+  },
+  "2023-10-04": {
+   "targets": "reference_masks/2023-10-04/final/2023-10-04_fractions_375m_2026-11-22.tif",
+   "done_polygons": 10,
+   "checked_cells": 3227
+  }
+ },
+ "note": "7 dates, noisy all-season RF maps (gate 06), anchored VIIRS; blind 2023-04-19 + 2023-10-04"
+}

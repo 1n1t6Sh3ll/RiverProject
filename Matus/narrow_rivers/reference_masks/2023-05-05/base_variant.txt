@@ -1,0 +1,3 @@
+rf + channel rule
+from ..\patches\nenana_20230505\rf_allseason_g06\2023-05-05_rf_class.tif, channel 2024-06-22_final_2026-11-20.tif, written 2026-11-28 21:37, hand labels win (0 px changed)
+variant g06

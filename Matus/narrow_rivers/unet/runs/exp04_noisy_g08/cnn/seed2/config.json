@@ -1,0 +1,39 @@
+{
+ "exp": "exp04_noisy_g08",
+ "rescore_outside": false,
+ "arch": "cnn",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "date": [
+  "2024-04-21",
+  "2023-05-05",
+  "2026-03-26",
+  "2024-06-22",
+  "2023-07-24",
+  "2024-09-02",
+  "2026-08-01"
+ ],
+ "done_from": null,
+ "split_from": "2024-04-21",
+ "note": "7 dates, noisy all-season RF maps (gate 08), anchored VIIRS; blind 2023-04-19 + 2023-10-04",
+ "epochs": 1500,
+ "lr": 0.002,
+ "width": 16,
+ "block": 4,
+ "max_unsure": 0.15,
+ "predict_dates": [],
+ "norm": "anchor",
+ "train_on": "all",
+ "export_suffix": "g08",
+ "eval_dates": [
+  "2023-04-19",
+  "2023-10-04"
+ ],
+ "overwrite": false,
+ "seed": 2
+}

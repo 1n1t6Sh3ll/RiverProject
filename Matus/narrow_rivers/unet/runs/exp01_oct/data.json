@@ -1,0 +1,11 @@
+{
+ "date": "2023-10-04",
+ "max_unsure": 0.15,
+ "block": 4,
+ "targets": "reference_masks/2023-10-04/final/2023-10-04_fractions_375m_2026-11-19.tif",
+ "done_polygons": 2,
+ "checked_cells": 711,
+ "checked_with_channel": 122,
+ "checked_pure_land": 589,
+ "note": "October; geoloc filter OFF; 2 done polygons; U-Net vs U-Net++ vs plain CNN"
+}

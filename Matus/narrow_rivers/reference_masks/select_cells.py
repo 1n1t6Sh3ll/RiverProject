@@ -5,6 +5,8 @@ Every cell of the study box that contains any water in the base mask is a
 candidate. A candidate is USABLE when all of these hold (reason code if not):
 
   outside_box     the cell lies fully inside the study box
+  cloud           no polygon of viirs_clouds/viirs_clouds_<date>.shp overlaps the cell
+                  (hand-drawn over the VIIRS image, 2026-11-28; viirs_clouds.py)
   no_landsat      every Landsat cell under it has data
   no_viirs        VIIRS I1..I5 are all valid
   unsure          RF-unsure (class 9) covers < --max-unsure of the cell
@@ -20,7 +22,7 @@ from the same file. Without the file (or with --no-correct) the uncorrected
 fractions are used and the uncertainty is the tracked offset length.
 
 Cells with only a trace of water are kept on purpose -- they are the narrow
-channels this work is about. Cloud is NOT checked here: that stays visual.
+channels this work is about. Cloud is checked by eye: you draw it in the cloud layer.
 
 Grid arithmetic is the exact overlap from classify/rf_fractions.py (12.5 Landsat
 cells per VIIRS cell, 50 x 50 fine cells per VIIRS cell).
@@ -53,6 +55,8 @@ sys.path.insert(0, PATCHES)
 sys.path.insert(0, os.path.join(NR_ROOT, "classify"))
 import patch_config as C
 from rf_fractions import _to_fine, SUB
+sys.path.insert(0, HERE)
+import viirs_clouds as VC
 
 WATER, LAND, UNSURE, OUTSIDE = 1, 4, 9, 0
 CHANNEL = (1, 2)     # a cell is a candidate if it holds river/water or river ice
@@ -228,9 +232,12 @@ def main(date, keep_frac, max_unsure, correct, unc_override=(None, None)):
     cy1 = vg["y1"] - rows * res
     inside = (cx0 >= lon0) & (cx0 + res <= lon1) & (cy1 <= lat1) & (cy1 - res >= lat0)
 
+    cloud, n_cloud_polys = VC.cloud_cells(date, vg)
+    print(f"  VIIRS cloud layer: {n_cloud_polys} polygon(s), {int(cloud.sum())} cloudy cells")
+
     candidate = water_f > 0
     reason = np.full((ny, nx), "", dtype=object)
-    for mask, code in ((~inside, "outside_box"), (outside_f > 0, "no_landsat"),
+    for mask, code in ((~inside, "outside_box"), (cloud, "cloud"), (outside_f > 0, "no_landsat"),
                        (~viirs_ok, "no_viirs"), (unsure_f >= max_unsure, "unsure"),
                        (keep < keep_frac, "geoloc")):
         reason[(reason == "") & mask] = code
@@ -263,7 +270,7 @@ def main(date, keep_frac, max_unsure, correct, unc_override=(None, None)):
 
     # report
     print(f"  {nx*ny:,} cells in the grid, {int(candidate.sum()):,} contain water")
-    for code in ("outside_box", "no_landsat", "no_viirs", "unsure", "geoloc"):
+    for code in ("outside_box", "cloud", "no_landsat", "no_viirs", "unsure", "geoloc"):
         print(f"    rejected {code:12} {int((candidate & (reason == code)).sum()):5,}")
     print(f"  USABLE {int(usable.sum()):,} cells, {len(getattr(outline, 'geoms', [outline]))} "
           f"separate piece(s)")
@@ -307,6 +314,8 @@ def main(date, keep_frac, max_unsure, correct, unc_override=(None, None)):
                "r_i2_corrected": round(r_cor, 4),
                "base": os.path.basename(base_path),
                "base_variant": open(os.path.join(out_dir, "base_variant.txt")).readline().strip(),
+               "cloud_polygons": n_cloud_polys, "cloudy_cells": int(cloud.sum()),
+               "candidates_in_cloud": int((candidate & cloud).sum()),
                "candidates": int(candidate.sum()), "usable": int(usable.sum())},
               open(os.path.join(run_dir, "config.json"), "w", encoding="utf-8"), indent=1)
     print(f"  run recorded in runs/{stamp}/")

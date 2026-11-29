@@ -1,0 +1,21 @@
+{
+ "date": "2024-06-22",
+ "exported": "2026-11-19_2118",
+ "base": "2024-06-22_base_water.tif",
+ "base_variant": "s2_ndwi010_k1",
+ "label_polygons": 124,
+ "override_polygons": 107,
+ "override_px": 6312,
+ "override_px_changed": 1397,
+ "override_vs_label_conflicts": 4,
+ "done_polygons": 1,
+ "usable_cells": 1207,
+ "done_cells": 109,
+ "class_px": {
+  "1": 42979,
+  "2": 0,
+  "3": 0,
+  "4": 1583816,
+  "9": 30
+ }
+}

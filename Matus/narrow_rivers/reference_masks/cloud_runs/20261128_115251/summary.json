@@ -1,0 +1,110 @@
+{
+ "script": "make_cloud_layers.py --apply",
+ "rule": "cell cloudy if any polygon overlaps any part of it (> 1e-6 of the cell)",
+ "dates": [
+  {
+   "date": "2023-04-19",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1325,
+   "usable_lost": 0,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2023-04-19_fractions_375m_2026-11-24.tif"
+  },
+  {
+   "date": "2023-05-05",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1014,
+   "usable_lost": 0,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2023-05-05_fractions_375m_2026-11-24_g06.tif"
+  },
+  {
+   "date": "2023-07-24",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 970,
+   "usable_lost": 0,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2023-07-24_fractions_375m_2026-11-24_g06.tif"
+  },
+  {
+   "date": "2023-10-04",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1397,
+   "usable_lost": 0,
+   "done_cells": 186,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2023-10-04_fractions_375m_2026-11-22.tif"
+  },
+  {
+   "date": "2024-04-21",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1660,
+   "usable_lost": 0,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2024-04-21_fractions_375m_2026-11-24_g06.tif"
+  },
+  {
+   "date": "2024-06-22",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1207,
+   "usable_lost": 0,
+   "done_cells": 109,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2024-06-22_fractions_375m_2026-11-20.tif"
+  },
+  {
+   "date": "2024-09-02",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1287,
+   "usable_lost": 0,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2024-09-02_fractions_375m_2026-11-24_g06.tif"
+  },
+  {
+   "date": "2025-07-04",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0
+  },
+  {
+   "date": "2026-03-26",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1198,
+   "usable_lost": 0,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2026-03-26_fractions_375m_2026-11-24_g06.tif"
+  },
+  {
+   "date": "2026-08-01",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1389,
+   "usable_lost": 0,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2026-08-01_fractions_375m_2026-11-24_g06.tif"
+  }
+ ]
+}

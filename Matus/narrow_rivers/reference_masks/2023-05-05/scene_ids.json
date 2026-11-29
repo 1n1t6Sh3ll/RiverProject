@@ -1,0 +1,31 @@
+{
+ "date": "2023-05-05",
+ "landsat_scene_id": "LC90690152023125LGN00",
+ "landsat_product_id": "LC09_L2SP_069015_20230505_20230507_02_T1",
+ "landsat_acquired_utc": "2023-05-05 21:12:40",
+ "viirs_satellite": "NOAA-20",
+ "viirs_granule": "j01_t2156532",
+ "viirs_start_utc": "2023-05-05 21:56:53",
+ "viirs_gap_min": 45.0,
+ "viirs_vza": 9.6,
+ "viirs_files": [
+  "SVI01_j01_d20230505_t2156532_e2158177_b28298_c20230505221137803553_oebc_ops.h5",
+  "SVI02_j01_d20230505_t2156532_e2158177_b28298_c20230505221140478919_oebc_ops.h5",
+  "SVI03_j01_d20230505_t2156532_e2158177_b28298_c20230505221142802720_oebc_ops.h5",
+  "SVI04_j01_d20230505_t2156532_e2158177_b28298_c20230505221145152052_oebc_ops.h5",
+  "SVI05_j01_d20230505_t2156532_e2158177_b28298_c20230505221147545686_oebc_ops.h5"
+ ],
+ "s2_on_disk": false,
+ "s2_product_ids": [
+  "S2B_MSIL2A_20230505T214529_N0509_R129_T05WPM_20230505T224502",
+  "S2B_MSIL2A_20230505T214529_N0509_R129_T06WVS_20230505T224502"
+ ],
+ "s2_tiles": [
+  "T05WPM",
+  "T06WVS"
+ ],
+ "s2_acquired_utc": "2023-05-05 21:47:25",
+ "s2_gap_landsat_h": 0.58,
+ "s2_gap_viirs_h": -0.16,
+ "s2_cloud_shadow_box_pct": 16.5
+}
