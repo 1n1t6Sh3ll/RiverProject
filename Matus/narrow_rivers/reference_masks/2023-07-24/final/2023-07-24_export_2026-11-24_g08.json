@@ -1,0 +1,27 @@
+{
+ "date": "2023-07-24",
+ "exported": "2026-11-24_g08",
+ "base": "2023-07-24_base_water.tif",
+ "base_variant": "rf + channel rule",
+ "label_polygons": 0,
+ "override_polygons": 0,
+ "override_px": 0,
+ "override_px_changed": 0,
+ "override_vs_label_conflicts": 0,
+ "june_channel_polygons": 0,
+ "june_channel_px": 0,
+ "june_channel_px_changed": 0,
+ "june_channel_summer_map": null,
+ "done_polygons": 0,
+ "usable_cells": 229,
+ "done_cells": 0,
+ "exclude_polygons": 0,
+ "excluded_cells": 0,
+ "class_px": {
+  "1": 23781,
+  "2": 0,
+  "3": 0,
+  "4": 1519330,
+  "9": 83714
+ }
+}

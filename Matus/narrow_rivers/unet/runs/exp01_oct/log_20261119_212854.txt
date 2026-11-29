@@ -1,0 +1,167 @@
+Experiment exp01_oct - 2023-10-04, archs unet unetpp cnn, seeds [0, 1, 2, 3, 4]
+  targets from reference_masks\2023-10-04\final\2023-10-04_fractions_375m_2026-11-19.tif; 2 done polygon(s)
+  checked cells: 711 = 122 with river/ice + 589 pure land
+
+-- seed 0: train 531 cells (92 with river/ice), test 180 (30 with river/ice)
+    mean   channel MAE 0.079 (on river cells 0.265, false channel on land 0.042)  r nan | MAE river 0.036 ice 0.044 snow 0.122 land 0.177
+    rf     channel MAE 0.049 (on river cells 0.23, false channel on land 0.013)  r 0.54 | MAE river 0.023 ice 0.027 snow 0.060 land 0.099
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.5686  (0 s)
+    step   300  train loss 0.2891  (3 s)
+    step   600  train loss 0.2714  (7 s)
+    step   900  train loss 0.2694  (10 s)
+    step  1200  train loss 0.2697  (13 s)
+    step  1500  train loss 0.2594  (16 s)
+    unet   channel MAE 0.029 (on river cells 0.174, false channel on land 0.0)  r 0.77 | MAE river 0.016 ice 0.017 snow 0.061 land 0.081
+    (train channel MAE 0.003, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.5768  (0 s)
+    step   300  train loss 0.2932  (4 s)
+    step   600  train loss 0.2721  (8 s)
+    step   900  train loss 0.2592  (13 s)
+    step  1200  train loss 0.2561  (17 s)
+    step  1500  train loss 0.2784  (21 s)
+    unetpp channel MAE 0.025 (on river cells 0.147, false channel on land 0.001)  r 0.82 | MAE river 0.017 ice 0.014 snow 0.061 land 0.077
+    (train channel MAE 0.004, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.7099  (0 s)
+    step   300  train loss 0.2888  (2 s)
+    step   600  train loss 0.2805  (4 s)
+    step   900  train loss 0.2605  (6 s)
+    step  1200  train loss 0.2588  (8 s)
+    step  1500  train loss 0.2622  (10 s)
+    cnn    channel MAE 0.030 (on river cells 0.176, false channel on land 0.001)  r 0.82 | MAE river 0.019 ice 0.015 snow 0.048 land 0.068
+    (train channel MAE 0.006, overfitting check)
+
+-- seed 1: train 535 cells (91 with river/ice), test 176 (31 with river/ice)
+    mean   channel MAE 0.082 (on river cells 0.274, false channel on land 0.041)  r nan | MAE river 0.036 ice 0.047 snow 0.129 land 0.191
+    rf     channel MAE 0.049 (on river cells 0.233, false channel on land 0.01)  r 0.69 | MAE river 0.022 ice 0.029 snow 0.064 land 0.102
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.2417  (0 s)
+    step   300  train loss 0.2644  (3 s)
+    step   600  train loss 0.2549  (6 s)
+    step   900  train loss 0.2563  (10 s)
+    step  1200  train loss 0.2536  (13 s)
+    step  1500  train loss 0.2557  (19 s)
+    unet   channel MAE 0.026 (on river cells 0.131, false channel on land 0.003)  r 0.87 | MAE river 0.016 ice 0.017 snow 0.071 land 0.084
+    (train channel MAE 0.002, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.3161  (0 s)
+    step   300  train loss 0.2662  (7 s)
+    step   600  train loss 0.2588  (15 s)
+    step   900  train loss 0.2521  (22 s)
+    step  1200  train loss 0.2540  (30 s)
+    step  1500  train loss 0.2607  (37 s)
+    unetpp channel MAE 0.030 (on river cells 0.158, false channel on land 0.002)  r 0.81 | MAE river 0.019 ice 0.017 snow 0.072 land 0.092
+    (train channel MAE 0.003, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.0902  (0 s)
+    step   300  train loss 0.2665  (4 s)
+    step   600  train loss 0.2533  (8 s)
+    step   900  train loss 0.2538  (11 s)
+    step  1200  train loss 0.2530  (15 s)
+    step  1500  train loss 0.2514  (19 s)
+    cnn    channel MAE 0.029 (on river cells 0.164, false channel on land 0.0)  r 0.78 | MAE river 0.016 ice 0.020 snow 0.070 land 0.082
+    (train channel MAE 0.003, overfitting check)
+
+-- seed 2: train 532 cells (92 with river/ice), test 179 (30 with river/ice)
+    mean   channel MAE 0.074 (on river cells 0.219, false channel on land 0.045)  r nan | MAE river 0.034 ice 0.041 snow 0.139 land 0.189
+    rf     channel MAE 0.049 (on river cells 0.179, false channel on land 0.023)  r 0.56 | MAE river 0.023 ice 0.029 snow 0.070 land 0.107
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.2154  (0 s)
+    step   300  train loss 0.2945  (6 s)
+    step   600  train loss 0.2867  (12 s)
+    step   900  train loss 0.2659  (18 s)
+    step  1200  train loss 0.2577  (23 s)
+    step  1500  train loss 0.2572  (29 s)
+    unet   channel MAE 0.033 (on river cells 0.138, false channel on land 0.012)  r 0.70 | MAE river 0.019 ice 0.019 snow 0.080 land 0.107
+    (train channel MAE 0.004, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.1050  (0 s)
+    step   300  train loss 0.2756  (8 s)
+    step   600  train loss 0.2696  (15 s)
+    step   900  train loss 0.2569  (23 s)
+    step  1200  train loss 0.2641  (30 s)
+    step  1500  train loss 0.2573  (37 s)
+    unetpp channel MAE 0.034 (on river cells 0.15, false channel on land 0.01)  r 0.65 | MAE river 0.021 ice 0.017 snow 0.080 land 0.104
+    (train channel MAE 0.003, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.4199  (0 s)
+    step   300  train loss 0.2840  (4 s)
+    step   600  train loss 0.2625  (8 s)
+    step   900  train loss 0.2576  (11 s)
+    step  1200  train loss 0.2571  (15 s)
+    step  1500  train loss 0.2580  (19 s)
+    cnn    channel MAE 0.022 (on river cells 0.117, false channel on land 0.003)  r 0.90 | MAE river 0.012 ice 0.013 snow 0.061 land 0.077
+    (train channel MAE 0.003, overfitting check)
+
+-- seed 3: train 533 cells (91 with river/ice), test 178 (31 with river/ice)
+    mean   channel MAE 0.073 (on river cells 0.202, false channel on land 0.045)  r nan | MAE river 0.033 ice 0.041 snow 0.124 land 0.170
+    rf     channel MAE 0.050 (on river cells 0.177, false channel on land 0.024)  r 0.52 | MAE river 0.026 ice 0.032 snow 0.064 land 0.108
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.5619  (0 s)
+    step   300  train loss 0.3100  (6 s)
+    step   600  train loss 0.2698  (12 s)
+    step   900  train loss 0.2676  (18 s)
+    step  1200  train loss 0.2701  (24 s)
+    step  1500  train loss 0.2612  (30 s)
+    unet   channel MAE 0.039 (on river cells 0.145, false channel on land 0.017)  r 0.73 | MAE river 0.022 ice 0.021 snow 0.060 land 0.092
+    (train channel MAE 0.006, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.5103  (0 s)
+    step   300  train loss 0.2976  (8 s)
+    step   600  train loss 0.2659  (16 s)
+    step   900  train loss 0.2661  (24 s)
+    step  1200  train loss 0.2619  (31 s)
+    step  1500  train loss 0.2645  (39 s)
+    unetpp channel MAE 0.034 (on river cells 0.162, false channel on land 0.007)  r 0.72 | MAE river 0.020 ice 0.017 snow 0.057 land 0.083
+    (train channel MAE 0.004, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.7369  (0 s)
+    step   300  train loss 0.2951  (4 s)
+    step   600  train loss 0.2749  (8 s)
+    step   900  train loss 0.2666  (11 s)
+    step  1200  train loss 0.2617  (15 s)
+    step  1500  train loss 0.2610  (19 s)
+    cnn    channel MAE 0.030 (on river cells 0.125, false channel on land 0.009)  r 0.78 | MAE river 0.018 ice 0.016 snow 0.057 land 0.082
+    (train channel MAE 0.004, overfitting check)
+
+-- seed 4: train 533 cells (92 with river/ice), test 178 (30 with river/ice)
+    mean   channel MAE 0.069 (on river cells 0.174, false channel on land 0.048)  r nan | MAE river 0.033 ice 0.037 snow 0.115 land 0.167
+    rf     channel MAE 0.048 (on river cells 0.181, false channel on land 0.022)  r 0.41 | MAE river 0.025 ice 0.026 snow 0.036 land 0.080
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.4913  (0 s)
+    step   300  train loss 0.3252  (6 s)
+    step   600  train loss 0.2925  (12 s)
+    step   900  train loss 0.3025  (18 s)
+    step  1200  train loss 0.2859  (23 s)
+    step  1500  train loss 0.2900  (29 s)
+    unet   channel MAE 0.042 (on river cells 0.193, false channel on land 0.012)  r 0.58 | MAE river 0.025 ice 0.018 snow 0.042 land 0.074
+    (train channel MAE 0.004, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.6013  (0 s)
+    step   300  train loss 0.3196  (8 s)
+    step   600  train loss 0.2928  (15 s)
+    step   900  train loss 0.2879  (23 s)
+    step  1200  train loss 0.2868  (31 s)
+    step  1500  train loss 0.2919  (38 s)
+    unetpp channel MAE 0.035 (on river cells 0.142, false channel on land 0.013)  r 0.64 | MAE river 0.022 ice 0.014 snow 0.039 land 0.068
+    (train channel MAE 0.003, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.3683  (0 s)
+    step   300  train loss 0.3134  (4 s)
+    step   600  train loss 0.2949  (7 s)
+    step   900  train loss 0.2862  (11 s)
+    step  1200  train loss 0.2882  (15 s)
+    step  1500  train loss 0.2861  (18 s)
+    cnn    channel MAE 0.029 (on river cells 0.143, false channel on land 0.007)  r 0.66 | MAE river 0.017 ice 0.013 snow 0.040 land 0.060
+    (train channel MAE 0.003, overfitting check)
+
+  TEST channel MAE, mean +- sd over seeds (lower is better):
+    mean    0.075 +- 0.005  (n=5)
+    rf      0.049 +- 0.001  (n=5)
+    unet    0.034 +- 0.006  (n=5)
+    unetpp  0.032 +- 0.004  (n=5)
+    cnn     0.028 +- 0.003  (n=5)
+
+  saved in unet\runs\exp01_oct; runs/INDEX.csv updated

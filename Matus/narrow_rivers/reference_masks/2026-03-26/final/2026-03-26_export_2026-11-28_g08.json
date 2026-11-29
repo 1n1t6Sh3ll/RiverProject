@@ -1,0 +1,60 @@
+{
+ "date": "2026-03-26",
+ "exported": "2026-11-28_g08",
+ "base": "2026-03-26_base_water.tif",
+ "base_variant": "rf + channel rule",
+ "label_polygons": 0,
+ "override_polygons": 0,
+ "override_px": 0,
+ "override_px_changed": 0,
+ "override_vs_label_conflicts": 0,
+ "june_channel_polygons": 0,
+ "june_channel_px": 0,
+ "june_channel_px_changed": 0,
+ "june_channel_summer_map": null,
+ "done_polygons": 0,
+ "usable_cells": 1100,
+ "done_cells": 0,
+ "exclude_polygons": 0,
+ "excluded_cells": 0,
+ "cloud_polygons": 0,
+ "cloud_cells": 0,
+ "scene_ids": {
+  "date": "2026-03-26",
+  "landsat_scene_id": "LC90690152026085LGN00",
+  "landsat_product_id": "LC09_L2SP_069015_20260326_20260330_02_T1",
+  "landsat_acquired_utc": "2026-03-26 21:12:56",
+  "viirs_satellite": "NOAA-20",
+  "viirs_granule": "j01_t2133484",
+  "viirs_start_utc": "2026-03-26 21:33:48",
+  "viirs_gap_min": 21.4,
+  "viirs_vza": 28.6,
+  "viirs_files": [
+   "SVI01_j01_d20260326_t2133484_e2135129_b43280_c20260326215053034000_oeac_ops.h5",
+   "SVI02_j01_d20260326_t2133484_e2135129_b43280_c20260326215057451000_oeac_ops.h5",
+   "SVI03_j01_d20260326_t2133484_e2135129_b43280_c20260326215102055000_oeac_ops.h5",
+   "SVI04_j01_d20260326_t2133484_e2135129_b43280_c20260326215106128000_oeac_ops.h5",
+   "SVI05_j01_d20260326_t2133484_e2135129_b43280_c20260326215110337000_oeac_ops.h5"
+  ],
+  "s2_on_disk": false,
+  "s2_product_ids": [
+   "S2C_MSIL2A_20260325T214531_N0512_R129_T05WPM_20260326T004908",
+   "S2C_MSIL2A_20260325T214531_N0512_R129_T06WVS_20260326T004908"
+  ],
+  "s2_tiles": [
+   "T05WPM",
+   "T06WVS"
+  ],
+  "s2_acquired_utc": "2026-03-25 21:47:24",
+  "s2_gap_landsat_h": -23.43,
+  "s2_gap_viirs_h": -23.77,
+  "s2_cloud_shadow_box_pct": 42.4
+ },
+ "class_px": {
+  "1": 0,
+  "2": 42934,
+  "3": 875332,
+  "4": 580460,
+  "9": 128099
+ }
+}

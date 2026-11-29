@@ -1,0 +1,215 @@
+{
+ "train_dates": [
+  "2024-06-22",
+  "2023-10-04",
+  "2024-04-21"
+ ],
+ "snow_ndsi": 0.4,
+ "lodo": {
+  "anchored": {
+   "2024-06-22": {
+    "river": 0.931,
+    "land": 0.914
+   },
+   "2023-10-04": {
+    "river": 0.853,
+    "ice": 0.817,
+    "snow": 0.0,
+    "land": 0.888,
+    "frozen (ice+snow)": 0.849
+   },
+   "2024-04-21": {
+    "river": 0.518,
+    "ice": 0.351,
+    "snow": 0.365,
+    "land": 0.995,
+    "frozen (ice+snow)": 0.922
+   }
+  },
+  "raw": {
+   "2024-06-22": {
+    "river": 0.866,
+    "land": 0.939
+   },
+   "2023-10-04": {
+    "river": 0.935,
+    "ice": 0.149,
+    "snow": 0.562,
+    "land": 0.188,
+    "frozen (ice+snow)": 0.539
+   },
+   "2024-04-21": {
+    "river": 0.749,
+    "ice": 0.987,
+    "snow": 0.0,
+    "land": 0.897,
+    "frozen (ice+snow)": 0.993
+   }
+  }
+ },
+ "dates": {
+  "2023-04-19": {
+   "features": "raw",
+   "share_pct": {
+    "river": 0.04,
+    "ice": 15.96,
+    "snow": 48.29,
+    "land": 32.34,
+    "unsure": 3.37
+   },
+   "river_in_jrc_pct": 15.8,
+   "jrc50_channel_pct": {
+    "river": 0.1,
+    "ice": 8.7,
+    "snow": 90.9
+   },
+   "summer_mode": false,
+   "hand_px": 0
+  },
+  "2023-05-05": {
+   "features": "raw",
+   "share_pct": {
+    "river": 4.39,
+    "ice": 31.24,
+    "snow": 14.96,
+    "land": 25.39,
+    "unsure": 24.02
+   },
+   "river_in_jrc_pct": 6.7,
+   "jrc50_channel_pct": {
+    "river": 7.2,
+    "ice": 86.7,
+    "snow": 3.2
+   },
+   "summer_mode": false,
+   "hand_px": 0
+  },
+  "2023-07-24": {
+   "features": "anchored",
+   "share_pct": {
+    "river": 2.55,
+    "ice": 0.0,
+    "snow": 0.0,
+    "land": 96.09,
+    "unsure": 1.36
+   },
+   "river_in_jrc_pct": 68.3,
+   "jrc50_channel_pct": {
+    "river": 55.5,
+    "ice": 0.0,
+    "snow": 0.0
+   },
+   "summer_mode": true,
+   "hand_px": 0
+  },
+  "2023-10-04": {
+   "features": "anchored",
+   "share_pct": {
+    "river": 2.32,
+    "ice": 2.78,
+    "snow": 2.15,
+    "land": 88.69,
+    "unsure": 4.07
+   },
+   "river_in_jrc_pct": 30.7,
+   "jrc50_channel_pct": {
+    "river": 20.4,
+    "ice": 40.2,
+    "snow": 4.2
+   },
+   "summer_mode": false,
+   "hand_px": 0
+  },
+  "2024-04-21": {
+   "features": "anchored",
+   "share_pct": {
+    "river": 5.53,
+    "ice": 6.85,
+    "snow": 1.43,
+    "land": 72.32,
+    "unsure": 13.86
+   },
+   "river_in_jrc_pct": 9.4,
+   "jrc50_channel_pct": {
+    "river": 13.6,
+    "ice": 73.5,
+    "snow": 0.8
+   },
+   "summer_mode": false,
+   "hand_px": 0
+  },
+  "2024-06-22": {
+   "features": "anchored",
+   "share_pct": {
+    "river": 4.21,
+    "ice": 0.0,
+    "snow": 0.0,
+    "land": 93.8,
+    "unsure": 1.99
+   },
+   "river_in_jrc_pct": 43.4,
+   "jrc50_channel_pct": {
+    "river": 56.2,
+    "ice": 0.0,
+    "snow": 0.0
+   },
+   "summer_mode": true,
+   "hand_px": 0
+  },
+  "2024-09-02": {
+   "features": "anchored",
+   "share_pct": {
+    "river": 2.5,
+    "ice": 0.0,
+    "snow": 0.0,
+    "land": 94.92,
+    "unsure": 2.58
+   },
+   "river_in_jrc_pct": 59.5,
+   "jrc50_channel_pct": {
+    "river": 43.2,
+    "ice": 0.0,
+    "snow": 0.0
+   },
+   "summer_mode": true,
+   "hand_px": 0
+  },
+  "2026-03-26": {
+   "features": "raw",
+   "share_pct": {
+    "river": 0.0,
+    "ice": 9.91,
+    "snow": 48.26,
+    "land": 39.24,
+    "unsure": 2.58
+   },
+   "river_in_jrc_pct": 0.0,
+   "jrc50_channel_pct": {
+    "river": 0.0,
+    "ice": 8.3,
+    "snow": 91.6
+   },
+   "summer_mode": false,
+   "hand_px": 0
+  },
+  "2026-08-01": {
+   "features": "anchored",
+   "share_pct": {
+    "river": 4.54,
+    "ice": 0.0,
+    "snow": 0.0,
+    "land": 93.34,
+    "unsure": 2.11
+   },
+   "river_in_jrc_pct": 29.8,
+   "jrc50_channel_pct": {
+    "river": 40.6,
+    "ice": 0.0,
+    "snow": 0.0
+   },
+   "summer_mode": true,
+   "hand_px": 0
+  }
+ },
+ "min_conf": 0.6
+}

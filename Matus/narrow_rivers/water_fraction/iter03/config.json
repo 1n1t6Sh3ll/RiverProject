@@ -1,0 +1,42 @@
+{
+  "iter": "iter03",
+  "created": "2026-11-22T09:19:18",
+  "masks": [
+    "reference_masks\\2024-06-22\\final\\2024-06-22_final_2026-11-20.tif"
+  ],
+  "jrc": "patches\\nenana_20240622\\2024-06-22_water_occurrence.tif",
+  "weights": [
+    0.0,
+    0.02564102564102564,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "detect_thr": 0.01,
+  "mode": "missed",
+  "missed_max_pct": 0.0,
+  "formula": "value = 1-(1-occ)*(1-w)**k ; wf = sum(value*overlap)/sum(overlap)",
+  "alaska_grid": {
+    "lon": [
+      -171.0,
+      -129.0
+    ],
+    "lat": [
+      54.0,
+      72.0
+    ],
+    "W": 12432,
+    "H": 5328,
+    "res": 0.0033783783783783786
+  },
+  "box_in_alaska": {
+    "row0": 2209,
+    "col0": 6412,
+    "H": 132,
+    "W": 80
+  },
+  "nodata": -9999.0,
+  "alaska_tif_cells": "fully covered cells only"
+}

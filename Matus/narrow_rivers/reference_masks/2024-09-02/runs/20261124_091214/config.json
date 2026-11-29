@@ -1,0 +1,16 @@
+{
+ "script": "select_cells.py",
+ "date": "2024-09-02",
+ "keep_frac": 0.0,
+ "max_unsure": 0.15,
+ "correction_east_m": 0.0,
+ "correction_north_m": 0.0,
+ "uncertainty_e_m": 180.0,
+ "uncertainty_n_m": 180.0,
+ "r_i2_raw": -0.198,
+ "r_i2_corrected": -0.198,
+ "base": "2024-09-02_base_water.tif",
+ "base_variant": "rf + channel rule",
+ "candidates": 1760,
+ "usable": 1287
+}

@@ -1,0 +1,266 @@
+{
+ "unet": {
+  "test": {
+   "n_cells": 14813,
+   "n_channel_cells": 1951,
+   "mae_river": 0.014438011683523655,
+   "mae_ice": 0.006474217399954796,
+   "mae_snow": 0.03421969339251518,
+   "mae_land": 0.04278816655278206,
+   "mae_channel": 0.020234422758221626,
+   "mae_channel_on_channel_cells": 0.12701091170310974,
+   "false_channel_on_land_cells": 0.004037804435938597,
+   "r_channel": 0.8313995039323233
+  },
+  "train": {
+   "n_cells": 45502,
+   "n_channel_cells": 6882,
+   "mae_river": 0.00724309915676713,
+   "mae_ice": 0.004328146111220121,
+   "mae_snow": 0.0204845629632473,
+   "mae_land": 0.024291761219501495,
+   "mae_channel": 0.010757872834801674,
+   "mae_channel_on_channel_cells": 0.06206837296485901,
+   "false_channel_on_land_cells": 0.001614452456124127,
+   "r_channel": 0.9613684753604187
+  },
+  "test_by_date": {
+   "2024-04-21": {
+    "n_cells": 1634,
+    "n_channel_cells": 424,
+    "mae_river": 0.026568759232759476,
+    "mae_ice": 0.013583901338279247,
+    "mae_snow": 0.024750135838985443,
+    "mae_land": 0.040562212467193604,
+    "mae_channel": 0.03615061193704605,
+    "mae_channel_on_channel_cells": 0.10964000225067139,
+    "false_channel_on_land_cells": 0.010398954153060913,
+    "r_channel": 0.8830803685908984
+   },
+   "2023-05-05": {
+    "n_cells": 955,
+    "n_channel_cells": 259,
+    "mae_river": 0.019874874502420425,
+    "mae_ice": 0.030364733189344406,
+    "mae_snow": 0.1330244094133377,
+    "mae_land": 0.10608295351266861,
+    "mae_channel": 0.04816479980945587,
+    "mae_channel_on_channel_cells": 0.15488660335540771,
+    "false_channel_on_land_cells": 0.00845079030841589,
+    "r_channel": 0.8127215169232791
+   },
+   "2026-03-26": {
+    "n_cells": 2488,
+    "n_channel_cells": 246,
+    "mae_river": 0.0007877636817283928,
+    "mae_ice": 0.01736111380159855,
+    "mae_snow": 0.1357407420873642,
+    "mae_land": 0.12624986469745636,
+    "mae_channel": 0.0176848191767931,
+    "mae_channel_on_channel_cells": 0.14542417228221893,
+    "false_channel_on_land_cells": 0.00366881862282753,
+    "r_channel": 0.7955296364972863
+   },
+   "2024-06-22": {
+    "n_cells": 2524,
+    "n_channel_cells": 254,
+    "mae_river": 0.01473978441208601,
+    "mae_ice": 8.272848936030641e-05,
+    "mae_snow": 5.707233867724426e-05,
+    "mae_land": 0.014846847392618656,
+    "mae_channel": 0.014798587188124657,
+    "mae_channel_on_channel_cells": 0.12654010951519012,
+    "false_channel_on_land_cells": 0.0022953508887439966,
+    "r_channel": 0.8414258749766312
+   },
+   "2023-07-24": {
+    "n_cells": 2458,
+    "n_channel_cells": 189,
+    "mae_river": 0.01325835008174181,
+    "mae_ice": 0.0001362187322229147,
+    "mae_snow": 0.00010873124847421423,
+    "mae_land": 0.013442681171000004,
+    "mae_channel": 0.013360081240534782,
+    "mae_channel_on_channel_cells": 0.14295285940170288,
+    "false_channel_on_land_cells": 0.0025654437486082315,
+    "r_channel": 0.7105060729824916
+   },
+   "2024-09-02": {
+    "n_cells": 2370,
+    "n_channel_cells": 269,
+    "mae_river": 0.013646584935486317,
+    "mae_ice": 0.00015666914987377822,
+    "mae_snow": 0.00012359986430965364,
+    "mae_land": 0.013871855102479458,
+    "mae_channel": 0.013767381198704243,
+    "mae_channel_on_channel_cells": 0.09141162782907486,
+    "false_channel_on_land_cells": 0.0038262566085904837,
+    "r_channel": 0.7141026369263368
+   },
+   "2026-08-01": {
+    "n_cells": 2384,
+    "n_channel_cells": 310,
+    "mae_river": 0.019874919205904007,
+    "mae_ice": 0.0002511655620764941,
+    "mae_snow": 0.0004148763546254486,
+    "mae_land": 0.020441139116883278,
+    "mae_channel": 0.020069541409611702,
+    "mae_channel_on_channel_cells": 0.1344255805015564,
+    "false_channel_on_land_cells": 0.002976788207888603,
+    "r_channel": 0.8447581607230278
+   }
+  },
+  "outside": {
+   "n_cells": 0,
+   "n_channel_cells": 0,
+   "mae_channel": null,
+   "mae_channel_on_channel_cells": null,
+   "false_channel_on_land_cells": null,
+   "r_channel": null,
+   "mae_river": null,
+   "mae_ice": null,
+   "mae_snow": null,
+   "mae_land": null
+  },
+  "outside_by_date": {
+   "2024-04-21": {
+    "n_cells": 0,
+    "n_channel_cells": 0,
+    "mae_channel": null,
+    "mae_channel_on_channel_cells": null,
+    "false_channel_on_land_cells": null,
+    "r_channel": null,
+    "mae_river": null,
+    "mae_ice": null,
+    "mae_snow": null,
+    "mae_land": null
+   },
+   "2023-05-05": {
+    "n_cells": 0,
+    "n_channel_cells": 0,
+    "mae_channel": null,
+    "mae_channel_on_channel_cells": null,
+    "false_channel_on_land_cells": null,
+    "r_channel": null,
+    "mae_river": null,
+    "mae_ice": null,
+    "mae_snow": null,
+    "mae_land": null
+   },
+   "2026-03-26": {
+    "n_cells": 0,
+    "n_channel_cells": 0,
+    "mae_channel": null,
+    "mae_channel_on_channel_cells": null,
+    "false_channel_on_land_cells": null,
+    "r_channel": null,
+    "mae_river": null,
+    "mae_ice": null,
+    "mae_snow": null,
+    "mae_land": null
+   },
+   "2024-06-22": {
+    "n_cells": 0,
+    "n_channel_cells": 0,
+    "mae_channel": null,
+    "mae_channel_on_channel_cells": null,
+    "false_channel_on_land_cells": null,
+    "r_channel": null,
+    "mae_river": null,
+    "mae_ice": null,
+    "mae_snow": null,
+    "mae_land": null
+   },
+   "2023-07-24": {
+    "n_cells": 0,
+    "n_channel_cells": 0,
+    "mae_channel": null,
+    "mae_channel_on_channel_cells": null,
+    "false_channel_on_land_cells": null,
+    "r_channel": null,
+    "mae_river": null,
+    "mae_ice": null,
+    "mae_snow": null,
+    "mae_land": null
+   },
+   "2024-09-02": {
+    "n_cells": 0,
+    "n_channel_cells": 0,
+    "mae_channel": null,
+    "mae_channel_on_channel_cells": null,
+    "false_channel_on_land_cells": null,
+    "r_channel": null,
+    "mae_river": null,
+    "mae_ice": null,
+    "mae_snow": null,
+    "mae_land": null
+   },
+   "2026-08-01": {
+    "n_cells": 0,
+    "n_channel_cells": 0,
+    "mae_channel": null,
+    "mae_channel_on_channel_cells": null,
+    "false_channel_on_land_cells": null,
+    "r_channel": null,
+    "mae_river": null,
+    "mae_ice": null,
+    "mae_snow": null,
+    "mae_land": null
+   }
+  },
+  "eval": {
+   "2023-04-19": {
+    "checked": {
+     "n_cells": 0,
+     "n_channel_cells": 0,
+     "mae_channel": null,
+     "mae_channel_on_channel_cells": null,
+     "false_channel_on_land_cells": null,
+     "r_channel": null,
+     "mae_river": null,
+     "mae_ice": null,
+     "mae_snow": null,
+     "mae_land": null
+    },
+    "all": {
+     "n_cells": 10125,
+     "n_channel_cells": 1330,
+     "mae_river": 0.0019424656638875604,
+     "mae_ice": 0.02115623466670513,
+     "mae_snow": 0.16639924049377441,
+     "mae_land": 0.15377198159694672,
+     "mae_channel": 0.02256506122648716,
+     "mae_channel_on_channel_cells": 0.11573423445224762,
+     "false_channel_on_land_cells": 0.008475805632770061,
+     "r_channel": 0.7667865780056525
+    }
+   },
+   "2023-10-04": {
+    "checked": {
+     "n_cells": 3227,
+     "n_channel_cells": 687,
+     "mae_river": 0.02661828324198723,
+     "mae_ice": 0.02778378687798977,
+     "mae_snow": 0.08353100717067719,
+     "mae_land": 0.12873105704784393,
+     "mae_channel": 0.051598887890577316,
+     "mae_channel_on_channel_cells": 0.16099083423614502,
+     "false_channel_on_land_cells": 0.02201138623058796,
+     "r_channel": 0.3685475332188956
+    },
+    "all": {
+     "n_cells": 9920,
+     "n_channel_cells": 1437,
+     "mae_river": 0.02342621423304081,
+     "mae_ice": 0.018076300621032715,
+     "mae_snow": 0.072400763630867,
+     "mae_land": 0.1055155098438263,
+     "mae_channel": 0.039629608392715454,
+     "mae_channel_on_channel_cells": 0.14322203397750854,
+     "false_channel_on_land_cells": 0.022081296890974045,
+     "r_channel": 0.3214248509707653
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "date": "2023-10-04",
+ "max_unsure": 0.15,
+ "block": 4,
+ "targets": "reference_masks/2023-10-04/final/2023-10-04_fractions_375m_2026-11-22.tif",
+ "done_polygons": 10,
+ "checked_cells": 3227,
+ "checked_with_channel": 674,
+ "checked_pure_land": 2553,
+ "checked_perfect": 855,
+ "note": "October; done areas spread over the box (10 polygons, 8 'not perfect')"
+}

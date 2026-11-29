@@ -1,0 +1,28 @@
+{
+ "script": "make_cloud_layers.py --apply",
+ "rule": "cell cloudy if any polygon overlaps any part of it (> 1e-6 of the cell)",
+ "dates": [
+  {
+   "date": "2024-04-21",
+   "cloud_polygons": 0,
+   "cloudy_cells": 0,
+   "usable_cells": 1660,
+   "usable_lost": 0,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2024-04-21_fractions_375m_2026-11-24_g06.tif"
+  },
+  {
+   "date": "2023-07-24",
+   "cloud_polygons": 23,
+   "cloudy_cells": 1204,
+   "usable_cells": 970,
+   "usable_lost": 128,
+   "done_cells": 0,
+   "done_lost": 0,
+   "override_polys_in_cloud": 0,
+   "fractions_checked": "2023-07-24_fractions_375m_2026-11-24_g06.tif"
+  }
+ ]
+}

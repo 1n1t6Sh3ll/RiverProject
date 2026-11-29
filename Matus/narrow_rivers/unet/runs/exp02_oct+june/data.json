@@ -1,0 +1,33 @@
+{
+ "date": "2023-10-04 + 2024-06-22",
+ "dates": [
+  "2023-10-04",
+  "2024-06-22"
+ ],
+ "max_unsure": 0.15,
+ "block": 4,
+ "done_from": "2023-10-04",
+ "split_from": "2023-10-04",
+ "targets": "2023-10-04_fractions_375m_2026-11-19.tif + 2024-06-22_fractions_375m_2026-11-19_2118.tif",
+ "done_polygons": 2,
+ "checked_cells": 1424,
+ "checked_with_channel": 235,
+ "checked_pure_land": 1189,
+ "by_date": {
+  "2023-10-04": {
+   "targets": "reference_masks/2023-10-04/final/2023-10-04_fractions_375m_2026-11-19.tif",
+   "done_polygons": 2,
+   "checked_cells": 711,
+   "checked_with_channel": 122,
+   "checked_pure_land": 589
+  },
+  "2024-06-22": {
+   "targets": "reference_masks/2024-06-22/final/2024-06-22_fractions_375m_2026-11-19_2118.tif",
+   "done_polygons": 2,
+   "checked_cells": 713,
+   "checked_with_channel": 113,
+   "checked_pure_land": 600
+  }
+ },
+ "note": "October + June together; June uses October done areas; same test blocks as exp01"
+}

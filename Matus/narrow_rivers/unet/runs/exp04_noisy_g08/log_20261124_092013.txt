@@ -1,0 +1,476 @@
+Experiment exp04_noisy_g08 - 2024-04-21 + 2023-05-05 + 2026-03-26 + 2024-06-22 + 2023-07-24 + 2024-09-02 + 2026-08-01, archs unet unetpp cnn, seeds [0, 1, 2, 3, 4], split from 2024-04-21
+  VIIRS normalisation: anchor; training on all cells; BLIND eval dates (never trained on): 2023-04-19 2023-10-04
+  2024-04-21: targets from reference_masks\2024-04-21\final\2024-04-21_fractions_375m_2026-11-24_g08.tif -- ALL covered cells (noisy reference): 3358 cells, 213 with river/ice; 0 excluded; 0 of them hand-checked
+  2023-05-05: targets from reference_masks\2023-05-05\final\2023-05-05_fractions_375m_2026-11-24_g08.tif -- ALL covered cells (noisy reference): 1134 cells, 366 with river/ice; 0 excluded; 0 of them hand-checked
+  2026-03-26: targets from reference_masks\2026-03-26\final\2026-03-26_fractions_375m_2026-11-24_g08.tif -- ALL covered cells (noisy reference): 8547 cells, 1104 with river/ice; 0 excluded; 0 of them hand-checked
+  2024-06-22: targets from reference_masks\2024-06-22\final\2024-06-22_fractions_375m_2026-11-20.tif -- ALL covered cells (noisy reference): 10270 cells, 1231 with river/ice; 0 excluded; 196 of them hand-checked
+  2023-07-24: targets from reference_masks\2023-07-24\final\2023-07-24_fractions_375m_2026-11-24_g08.tif -- ALL covered cells (noisy reference): 9204 cells, 229 with river/ice; 0 excluded; 0 of them hand-checked
+  2024-09-02: targets from reference_masks\2024-09-02\final\2024-09-02_fractions_375m_2026-11-24_g08.tif -- ALL covered cells (noisy reference): 8669 cells, 515 with river/ice; 0 excluded; 0 of them hand-checked
+  2026-08-01: targets from reference_masks\2026-08-01\final\2026-08-01_fractions_375m_2026-11-24_g08.tif -- ALL covered cells (noisy reference): 8705 cells, 336 with river/ice; 0 excluded; 0 of them hand-checked
+  BLIND 2023-04-19:
+  2023-04-19: targets from reference_masks\2023-04-19\final\2023-04-19_fractions_375m_2026-11-24.tif; 0 done polygon(s)
+  checked cells: 0 = 0 with river/ice + 0 pure land
+  outside cells (not checked, scored vs unchecked reference): 10125
+  BLIND 2023-10-04:
+  2023-10-04: targets from reference_masks\2023-10-04\final\2023-10-04_fractions_375m_2026-11-22.tif; 10 done polygon(s)
+  checked cells: 3227 = 674 with river/ice + 2553 pure land
+  of these: 855 in perfect done polygons, 2372 in 'not perfect' (class_id 1)
+  outside cells (not checked, scored vs unchecked reference): 6693
+
+-- seed 0: 2024-04-21 train 2510 (160 river/ice), test 848 (53 river/ice); 2023-05-05 train 984 (302 river/ice), test 150 (64 river/ice); 2026-03-26 train 6989 (897 river/ice), test 1558 (207 river/ice); 2024-06-22 train 8333 (1004 river/ice), test 1937 (227 river/ice); 2023-07-24 train 7420 (179 river/ice), test 1784 (50 river/ice); 2024-09-02 train 6924 (410 river/ice), test 1745 (105 river/ice); 2026-08-01 train 7019 (269 river/ice), test 1686 (67 river/ice)
+    mean   channel MAE 0.030 (on river cells 0.173, false channel on land 0.018)  r nan | MAE river 0.015 ice 0.017 snow 0.187 land 0.208
+      mean   2024-04-21: channel MAE 0.035, on river cells 0.294
+      mean   2023-05-05: channel MAE 0.165, on river cells 0.362
+      mean   2026-03-26: channel MAE 0.042, on river cells 0.196
+      mean   2024-06-22: channel MAE 0.037, on river cells 0.179
+      mean   2023-07-24: channel MAE 0.019, on river cells 0.053
+      mean   2024-09-02: channel MAE 0.021, on river cells 0.073
+      mean   2026-08-01: channel MAE 0.020, on river cells 0.056
+      mean   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.041
+      mean   BLIND 2023-10-04: checked cells (3227) channel MAE 0.054, on river cells 0.187 | all cells vs reference map (9920) 0.037
+    rf     channel MAE 0.017 (on river cells 0.13, false channel on land 0.007)  r 0.65 | MAE river 0.009 ice 0.009 snow 0.063 land 0.067
+      rf     2024-04-21: channel MAE 0.015, on river cells 0.168
+      rf     2023-05-05: channel MAE 0.121, on river cells 0.216
+      rf     2026-03-26: channel MAE 0.036, on river cells 0.168
+      rf     2024-06-22: channel MAE 0.019, on river cells 0.124
+      rf     2023-07-24: channel MAE 0.008, on river cells 0.068
+      rf     2024-09-02: channel MAE 0.008, on river cells 0.074
+      rf     2026-08-01: channel MAE 0.009, on river cells 0.059
+      rf     BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.047
+      rf     BLIND 2023-10-04: checked cells (3227) channel MAE 0.074, on river cells 0.177 | all cells vs reference map (9920) 0.062
+    static channel MAE 0.006 (on river cells 0.058, false channel on land 0.001)  r 0.89 | MAE river 0.011 ice 0.008 snow 0.094 land 0.098
+      static 2024-04-21: channel MAE 0.009, on river cells 0.144
+      static 2023-05-05: channel MAE 0.052, on river cells 0.121
+      static 2026-03-26: channel MAE 0.007, on river cells 0.052
+      static 2024-06-22: channel MAE 0.005, on river cells 0.045
+      static 2023-07-24: channel MAE 0.003, on river cells 0.055
+      static 2024-09-02: channel MAE 0.004, on river cells 0.038
+      static 2026-08-01: channel MAE 0.003, on river cells 0.032
+      static BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.009
+      static BLIND 2023-10-04: checked cells (3227) channel MAE 0.016, on river cells 0.070 | all cells vs reference map (9920) 0.011
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.6133  (0 s)
+    step   300  train loss 0.1208  (12 s)
+    step   600  train loss 0.0979  (25 s)
+    step   900  train loss 0.0960  (42 s)
+    step  1200  train loss 0.0898  (61 s)
+    step  1500  train loss 0.0884  (73 s)
+    unet   channel MAE 0.012 (on river cells 0.111, false channel on land 0.003)  r 0.79 | MAE river 0.006 ice 0.006 snow 0.028 land 0.031
+      unet   2024-04-21: channel MAE 0.017, on river cells 0.125
+      unet   2023-05-05: channel MAE 0.094, on river cells 0.206
+      unet   2026-03-26: channel MAE 0.021, on river cells 0.126
+      unet   2024-06-22: channel MAE 0.014, on river cells 0.109
+      unet   2023-07-24: channel MAE 0.003, on river cells 0.056
+      unet   2024-09-02: channel MAE 0.006, on river cells 0.079
+      unet   2026-08-01: channel MAE 0.005, on river cells 0.057
+      unet   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.056
+      unet   BLIND 2023-10-04: checked cells (3227) channel MAE 0.066, on river cells 0.169 | all cells vs reference map (9920) 0.051
+    (train channel MAE 0.007, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.5005  (0 s)
+    step   300  train loss 0.1287  (18 s)
+    step   600  train loss 0.0999  (35 s)
+    step   900  train loss 0.1077  (53 s)
+    step  1200  train loss 0.0961  (70 s)
+    step  1500  train loss 0.0934  (88 s)
+    unetpp channel MAE 0.011 (on river cells 0.102, false channel on land 0.003)  r 0.84 | MAE river 0.006 ice 0.005 snow 0.023 land 0.026
+      unetpp 2024-04-21: channel MAE 0.009, on river cells 0.110
+      unetpp 2023-05-05: channel MAE 0.076, on river cells 0.159
+      unetpp 2026-03-26: channel MAE 0.020, on river cells 0.127
+      unetpp 2024-06-22: channel MAE 0.014, on river cells 0.099
+      unetpp 2023-07-24: channel MAE 0.003, on river cells 0.057
+      unetpp 2024-09-02: channel MAE 0.007, on river cells 0.072
+      unetpp 2026-08-01: channel MAE 0.004, on river cells 0.060
+      unetpp BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.033
+      unetpp BLIND 2023-10-04: checked cells (3227) channel MAE 0.054, on river cells 0.188 | all cells vs reference map (9920) 0.036
+    (train channel MAE 0.009, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.5955  (0 s)
+    step   300  train loss 0.1231  (12 s)
+    step   600  train loss 0.1084  (27 s)
+    step   900  train loss 0.0996  (38 s)
+    step  1200  train loss 0.0964  (51 s)
+    step  1500  train loss 0.0950  (63 s)
+    cnn    channel MAE 0.011 (on river cells 0.1, false channel on land 0.003)  r 0.83 | MAE river 0.006 ice 0.005 snow 0.024 land 0.026
+      cnn    2024-04-21: channel MAE 0.009, on river cells 0.104
+      cnn    2023-05-05: channel MAE 0.096, on river cells 0.200
+      cnn    2026-03-26: channel MAE 0.020, on river cells 0.119
+      cnn    2024-06-22: channel MAE 0.013, on river cells 0.094
+      cnn    2023-07-24: channel MAE 0.004, on river cells 0.059
+      cnn    2024-09-02: channel MAE 0.006, on river cells 0.064
+      cnn    2026-08-01: channel MAE 0.004, on river cells 0.051
+      cnn    BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.032
+      cnn    BLIND 2023-10-04: checked cells (3227) channel MAE 0.060, on river cells 0.187 | all cells vs reference map (9920) 0.034
+    (train channel MAE 0.009, overfitting check)
+
+-- seed 1: 2024-04-21 train 2517 (160 river/ice), test 841 (53 river/ice); 2023-05-05 train 932 (276 river/ice), test 202 (90 river/ice); 2026-03-26 train 6921 (875 river/ice), test 1626 (229 river/ice); 2024-06-22 train 8330 (977 river/ice), test 1940 (254 river/ice); 2023-07-24 train 7488 (185 river/ice), test 1716 (44 river/ice); 2024-09-02 train 6975 (389 river/ice), test 1694 (126 river/ice); 2026-08-01 train 7060 (268 river/ice), test 1645 (68 river/ice)
+    mean   channel MAE 0.035 (on river cells 0.222, false channel on land 0.017)  r nan | MAE river 0.016 ice 0.020 snow 0.190 land 0.215
+      mean   2024-04-21: channel MAE 0.041, on river cells 0.409
+      mean   2023-05-05: channel MAE 0.217, on river cells 0.467
+      mean   2026-03-26: channel MAE 0.049, on river cells 0.249
+      mean   2024-06-22: channel MAE 0.044, on river cells 0.224
+      mean   2023-07-24: channel MAE 0.018, on river cells 0.062
+      mean   2024-09-02: channel MAE 0.019, on river cells 0.051
+      mean   2026-08-01: channel MAE 0.019, on river cells 0.068
+      mean   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.040
+      mean   BLIND 2023-10-04: checked cells (3227) channel MAE 0.053, on river cells 0.188 | all cells vs reference map (9920) 0.036
+    rf     channel MAE 0.020 (on river cells 0.143, false channel on land 0.008)  r 0.74 | MAE river 0.009 ice 0.011 snow 0.064 land 0.067
+      rf     2024-04-21: channel MAE 0.015, on river cells 0.181
+      rf     2023-05-05: channel MAE 0.122, on river cells 0.225
+      rf     2026-03-26: channel MAE 0.042, on river cells 0.199
+      rf     2024-06-22: channel MAE 0.022, on river cells 0.132
+      rf     2023-07-24: channel MAE 0.007, on river cells 0.052
+      rf     2024-09-02: channel MAE 0.008, on river cells 0.059
+      rf     2026-08-01: channel MAE 0.009, on river cells 0.069
+      rf     BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.049
+      rf     BLIND 2023-10-04: checked cells (3227) channel MAE 0.073, on river cells 0.175 | all cells vs reference map (9920) 0.061
+    static channel MAE 0.008 (on river cells 0.085, false channel on land 0.001)  r 0.89 | MAE river 0.017 ice 0.012 snow 0.104 land 0.108
+      static 2024-04-21: channel MAE 0.014, on river cells 0.226
+      static 2023-05-05: channel MAE 0.077, on river cells 0.172
+      static 2026-03-26: channel MAE 0.011, on river cells 0.080
+      static 2024-06-22: channel MAE 0.009, on river cells 0.070
+      static 2023-07-24: channel MAE 0.003, on river cells 0.042
+      static 2024-09-02: channel MAE 0.004, on river cells 0.040
+      static 2026-08-01: channel MAE 0.003, on river cells 0.042
+      static BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.009
+      static BLIND 2023-10-04: checked cells (3227) channel MAE 0.016, on river cells 0.070 | all cells vs reference map (9920) 0.011
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.2647  (0 s)
+    step   300  train loss 0.1198  (12 s)
+    step   600  train loss 0.0978  (32 s)
+    step   900  train loss 0.0980  (53 s)
+    step  1200  train loss 0.1007  (74 s)
+    step  1500  train loss 0.0915  (94 s)
+    unet   channel MAE 0.013 (on river cells 0.112, false channel on land 0.004)  r 0.86 | MAE river 0.007 ice 0.006 snow 0.026 land 0.029
+      unet   2024-04-21: channel MAE 0.013, on river cells 0.142
+      unet   2023-05-05: channel MAE 0.104, on river cells 0.208
+      unet   2026-03-26: channel MAE 0.022, on river cells 0.127
+      unet   2024-06-22: channel MAE 0.018, on river cells 0.108
+      unet   2023-07-24: channel MAE 0.003, on river cells 0.047
+      unet   2024-09-02: channel MAE 0.008, on river cells 0.056
+      unet   2026-08-01: channel MAE 0.005, on river cells 0.069
+      unet   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.063
+      unet   BLIND 2023-10-04: checked cells (3227) channel MAE 0.057, on river cells 0.184 | all cells vs reference map (9920) 0.040
+    (train channel MAE 0.008, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.2527  (0 s)
+    step   300  train loss 0.1054  (29 s)
+    step   600  train loss 0.0952  (59 s)
+    step   900  train loss 0.0925  (88 s)
+    step  1200  train loss 0.0815  (118 s)
+    step  1500  train loss 0.0786  (147 s)
+    unetpp channel MAE 0.014 (on river cells 0.117, false channel on land 0.003)  r 0.84 | MAE river 0.007 ice 0.007 snow 0.029 land 0.032
+      unetpp 2024-04-21: channel MAE 0.016, on river cells 0.165
+      unetpp 2023-05-05: channel MAE 0.099, on river cells 0.195
+      unetpp 2026-03-26: channel MAE 0.024, on river cells 0.140
+      unetpp 2024-06-22: channel MAE 0.017, on river cells 0.109
+      unetpp 2023-07-24: channel MAE 0.003, on river cells 0.049
+      unetpp 2024-09-02: channel MAE 0.007, on river cells 0.057
+      unetpp 2026-08-01: channel MAE 0.006, on river cells 0.085
+      unetpp BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.057
+      unetpp BLIND 2023-10-04: checked cells (3227) channel MAE 0.066, on river cells 0.159 | all cells vs reference map (9920) 0.049
+    (train channel MAE 0.005, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.2562  (0 s)
+    step   300  train loss 0.1114  (21 s)
+    step   600  train loss 0.0987  (42 s)
+    step   900  train loss 0.0960  (62 s)
+    step  1200  train loss 0.0915  (83 s)
+    step  1500  train loss 0.0886  (104 s)
+    cnn    channel MAE 0.012 (on river cells 0.103, false channel on land 0.003)  r 0.88 | MAE river 0.006 ice 0.006 snow 0.028 land 0.030
+      cnn    2024-04-21: channel MAE 0.011, on river cells 0.121
+      cnn    2023-05-05: channel MAE 0.093, on river cells 0.188
+      cnn    2026-03-26: channel MAE 0.022, on river cells 0.120
+      cnn    2024-06-22: channel MAE 0.016, on river cells 0.101
+      cnn    2023-07-24: channel MAE 0.003, on river cells 0.048
+      cnn    2024-09-02: channel MAE 0.006, on river cells 0.055
+      cnn    2026-08-01: channel MAE 0.004, on river cells 0.056
+      cnn    BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.037
+      cnn    BLIND 2023-10-04: checked cells (3227) channel MAE 0.052, on river cells 0.188 | all cells vs reference map (9920) 0.036
+    (train channel MAE 0.008, overfitting check)
+
+-- seed 2: 2024-04-21 train 2516 (160 river/ice), test 842 (53 river/ice); 2023-05-05 train 939 (285 river/ice), test 195 (81 river/ice); 2026-03-26 train 6965 (906 river/ice), test 1582 (198 river/ice); 2024-06-22 train 8334 (1008 river/ice), test 1936 (223 river/ice); 2023-07-24 train 7491 (190 river/ice), test 1713 (39 river/ice); 2024-09-02 train 6977 (431 river/ice), test 1692 (84 river/ice); 2026-08-01 train 7043 (282 river/ice), test 1662 (54 river/ice)
+    mean   channel MAE 0.033 (on river cells 0.216, false channel on land 0.017)  r nan | MAE river 0.016 ice 0.018 snow 0.193 land 0.216
+      mean   2024-04-21: channel MAE 0.040, on river cells 0.379
+      mean   2023-05-05: channel MAE 0.185, on river cells 0.420
+      mean   2026-03-26: channel MAE 0.044, on river cells 0.228
+      mean   2024-06-22: channel MAE 0.039, on river cells 0.203
+      mean   2023-07-24: channel MAE 0.019, on river cells 0.068
+      mean   2024-09-02: channel MAE 0.020, on river cells 0.069
+      mean   2026-08-01: channel MAE 0.020, on river cells 0.094
+      mean   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.041
+      mean   BLIND 2023-10-04: checked cells (3227) channel MAE 0.054, on river cells 0.187 | all cells vs reference map (9920) 0.037
+    rf     channel MAE 0.019 (on river cells 0.143, false channel on land 0.008)  r 0.72 | MAE river 0.009 ice 0.010 snow 0.061 land 0.065
+      rf     2024-04-21: channel MAE 0.016, on river cells 0.146
+      rf     2023-05-05: channel MAE 0.132, on river cells 0.239
+      rf     2026-03-26: channel MAE 0.038, on river cells 0.183
+      rf     2024-06-22: channel MAE 0.020, on river cells 0.127
+      rf     2023-07-24: channel MAE 0.007, on river cells 0.069
+      rf     2024-09-02: channel MAE 0.007, on river cells 0.066
+      rf     2026-08-01: channel MAE 0.011, on river cells 0.090
+      rf     BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.047
+      rf     BLIND 2023-10-04: checked cells (3227) channel MAE 0.074, on river cells 0.172 | all cells vs reference map (9920) 0.062
+    static channel MAE 0.007 (on river cells 0.079, false channel on land 0.001)  r 0.86 | MAE river 0.014 ice 0.009 snow 0.106 land 0.110
+      static 2024-04-21: channel MAE 0.017, on river cells 0.274
+      static 2023-05-05: channel MAE 0.056, on river cells 0.132
+      static 2026-03-26: channel MAE 0.008, on river cells 0.063
+      static 2024-06-22: channel MAE 0.006, on river cells 0.054
+      static 2023-07-24: channel MAE 0.003, on river cells 0.051
+      static 2024-09-02: channel MAE 0.003, on river cells 0.041
+      static 2026-08-01: channel MAE 0.004, on river cells 0.053
+      static BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.009
+      static BLIND 2023-10-04: checked cells (3227) channel MAE 0.016, on river cells 0.070 | all cells vs reference map (9920) 0.011
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.3735  (0 s)
+    step   300  train loss 0.1162  (22 s)
+    step   600  train loss 0.1013  (43 s)
+    step   900  train loss 0.0961  (63 s)
+    step  1200  train loss 0.0921  (85 s)
+    step  1500  train loss 0.0889  (106 s)
+    unet   channel MAE 0.011 (on river cells 0.116, false channel on land 0.003)  r 0.85 | MAE river 0.006 ice 0.006 snow 0.024 land 0.026
+      unet   2024-04-21: channel MAE 0.015, on river cells 0.160
+      unet   2023-05-05: channel MAE 0.097, on river cells 0.183
+      unet   2026-03-26: channel MAE 0.021, on river cells 0.137
+      unet   2024-06-22: channel MAE 0.012, on river cells 0.094
+      unet   2023-07-24: channel MAE 0.002, on river cells 0.067
+      unet   2024-09-02: channel MAE 0.005, on river cells 0.079
+      unet   2026-08-01: channel MAE 0.004, on river cells 0.076
+      unet   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.067
+      unet   BLIND 2023-10-04: checked cells (3227) channel MAE 0.048, on river cells 0.166 | all cells vs reference map (9920) 0.039
+    (train channel MAE 0.007, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.2352  (0 s)
+    step   300  train loss 0.1214  (30 s)
+    step   600  train loss 0.1227  (59 s)
+    step   900  train loss 0.1067  (78 s)
+    step  1200  train loss 0.1046  (107 s)
+    step  1500  train loss 0.1174  (137 s)
+    unetpp channel MAE 0.011 (on river cells 0.111, false channel on land 0.003)  r 0.87 | MAE river 0.006 ice 0.006 snow 0.023 land 0.025
+      unetpp 2024-04-21: channel MAE 0.013, on river cells 0.156
+      unetpp 2023-05-05: channel MAE 0.092, on river cells 0.192
+      unetpp 2026-03-26: channel MAE 0.022, on river cells 0.125
+      unetpp 2024-06-22: channel MAE 0.012, on river cells 0.094
+      unetpp 2023-07-24: channel MAE 0.002, on river cells 0.054
+      unetpp 2024-09-02: channel MAE 0.005, on river cells 0.068
+      unetpp 2026-08-01: channel MAE 0.003, on river cells 0.075
+      unetpp BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.037
+      unetpp BLIND 2023-10-04: checked cells (3227) channel MAE 0.044, on river cells 0.174 | all cells vs reference map (9920) 0.029
+    (train channel MAE 0.009, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.4202  (0 s)
+    step   300  train loss 0.1157  (20 s)
+    step   600  train loss 0.1042  (41 s)
+    step   900  train loss 0.0968  (61 s)
+    step  1200  train loss 0.0948  (82 s)
+    step  1500  train loss 0.0942  (102 s)
+    cnn    channel MAE 0.011 (on river cells 0.117, false channel on land 0.002)  r 0.85 | MAE river 0.005 ice 0.006 snow 0.024 land 0.026
+      cnn    2024-04-21: channel MAE 0.010, on river cells 0.105
+      cnn    2023-05-05: channel MAE 0.088, on river cells 0.186
+      cnn    2026-03-26: channel MAE 0.023, on river cells 0.144
+      cnn    2024-06-22: channel MAE 0.013, on river cells 0.106
+      cnn    2023-07-24: channel MAE 0.002, on river cells 0.050
+      cnn    2024-09-02: channel MAE 0.005, on river cells 0.078
+      cnn    2026-08-01: channel MAE 0.004, on river cells 0.077
+      cnn    BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.030
+      cnn    BLIND 2023-10-04: checked cells (3227) channel MAE 0.060, on river cells 0.200 | all cells vs reference map (9920) 0.039
+    (train channel MAE 0.009, overfitting check)
+
+-- seed 3: 2024-04-21 train 2516 (159 river/ice), test 842 (54 river/ice); 2023-05-05 train 930 (285 river/ice), test 204 (81 river/ice); 2026-03-26 train 6948 (900 river/ice), test 1599 (204 river/ice); 2024-06-22 train 8330 (1002 river/ice), test 1940 (229 river/ice); 2023-07-24 train 7485 (197 river/ice), test 1719 (32 river/ice); 2024-09-02 train 6968 (417 river/ice), test 1701 (98 river/ice); 2026-08-01 train 7168 (283 river/ice), test 1537 (53 river/ice)
+    mean   channel MAE 0.033 (on river cells 0.222, false channel on land 0.017)  r nan | MAE river 0.016 ice 0.019 snow 0.191 land 0.215
+      mean   2024-04-21: channel MAE 0.038, on river cells 0.338
+      mean   2023-05-05: channel MAE 0.175, on river cells 0.416
+      mean   2026-03-26: channel MAE 0.047, on river cells 0.252
+      mean   2024-06-22: channel MAE 0.042, on river cells 0.227
+      mean   2023-07-24: channel MAE 0.018, on river cells 0.080
+      mean   2024-09-02: channel MAE 0.019, on river cells 0.049
+      mean   2026-08-01: channel MAE 0.019, on river cells 0.073
+      mean   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.040
+      mean   BLIND 2023-10-04: checked cells (3227) channel MAE 0.053, on river cells 0.188 | all cells vs reference map (9920) 0.036
+    rf     channel MAE 0.019 (on river cells 0.154, false channel on land 0.008)  r 0.68 | MAE river 0.009 ice 0.010 snow 0.060 land 0.065
+      rf     2024-04-21: channel MAE 0.013, on river cells 0.128
+      rf     2023-05-05: channel MAE 0.142, on river cells 0.281
+      rf     2026-03-26: channel MAE 0.038, on river cells 0.191
+      rf     2024-06-22: channel MAE 0.022, on river cells 0.147
+      rf     2023-07-24: channel MAE 0.010, on river cells 0.109
+      rf     2024-09-02: channel MAE 0.006, on river cells 0.057
+      rf     2026-08-01: channel MAE 0.009, on river cells 0.074
+      rf     BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.051
+      rf     BLIND 2023-10-04: checked cells (3227) channel MAE 0.070, on river cells 0.170 | all cells vs reference map (9920) 0.059
+    static channel MAE 0.007 (on river cells 0.082, false channel on land 0.001)  r 0.89 | MAE river 0.016 ice 0.010 snow 0.105 land 0.108
+      static 2024-04-21: channel MAE 0.011, on river cells 0.170
+      static 2023-05-05: channel MAE 0.069, on river cells 0.174
+      static 2026-03-26: channel MAE 0.010, on river cells 0.077
+      static 2024-06-22: channel MAE 0.008, on river cells 0.068
+      static 2023-07-24: channel MAE 0.003, on river cells 0.039
+      static 2024-09-02: channel MAE 0.004, on river cells 0.042
+      static 2026-08-01: channel MAE 0.003, on river cells 0.032
+      static BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.009
+      static BLIND 2023-10-04: checked cells (3227) channel MAE 0.016, on river cells 0.070 | all cells vs reference map (9920) 0.011
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.4755  (0 s)
+    step   300  train loss 0.1110  (21 s)
+    step   600  train loss 0.0976  (40 s)
+    step   900  train loss 0.1145  (61 s)
+    step  1200  train loss 0.0987  (82 s)
+    step  1500  train loss 0.0939  (103 s)
+    unet   channel MAE 0.013 (on river cells 0.124, false channel on land 0.003)  r 0.82 | MAE river 0.006 ice 0.008 snow 0.025 land 0.025
+      unet   2024-04-21: channel MAE 0.014, on river cells 0.162
+      unet   2023-05-05: channel MAE 0.117, on river cells 0.256
+      unet   2026-03-26: channel MAE 0.026, on river cells 0.143
+      unet   2024-06-22: channel MAE 0.015, on river cells 0.109
+      unet   2023-07-24: channel MAE 0.002, on river cells 0.067
+      unet   2024-09-02: channel MAE 0.004, on river cells 0.044
+      unet   2026-08-01: channel MAE 0.004, on river cells 0.057
+      unet   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.028
+      unet   BLIND 2023-10-04: checked cells (3227) channel MAE 0.071, on river cells 0.183 | all cells vs reference map (9920) 0.051
+    (train channel MAE 0.009, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.4480  (0 s)
+    step   300  train loss 0.1414  (30 s)
+    step   600  train loss 0.0994  (59 s)
+    step   900  train loss 0.0946  (89 s)
+    step  1200  train loss 0.0991  (118 s)
+    step  1500  train loss 0.0849  (147 s)
+    unetpp channel MAE 0.013 (on river cells 0.134, false channel on land 0.003)  r 0.79 | MAE river 0.006 ice 0.008 snow 0.028 land 0.028
+      unetpp 2024-04-21: channel MAE 0.012, on river cells 0.134
+      unetpp 2023-05-05: channel MAE 0.118, on river cells 0.253
+      unetpp 2026-03-26: channel MAE 0.027, on river cells 0.176
+      unetpp 2024-06-22: channel MAE 0.016, on river cells 0.111
+      unetpp 2023-07-24: channel MAE 0.003, on river cells 0.074
+      unetpp 2024-09-02: channel MAE 0.005, on river cells 0.066
+      unetpp 2026-08-01: channel MAE 0.004, on river cells 0.057
+      unetpp BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.059
+      unetpp BLIND 2023-10-04: checked cells (3227) channel MAE 0.061, on river cells 0.192 | all cells vs reference map (9920) 0.044
+    (train channel MAE 0.006, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.5330  (0 s)
+    step   300  train loss 0.1117  (21 s)
+    step   600  train loss 0.1152  (41 s)
+    step   900  train loss 0.0954  (61 s)
+    step  1200  train loss 0.0965  (81 s)
+    step  1500  train loss 0.0898  (102 s)
+    cnn    channel MAE 0.013 (on river cells 0.129, false channel on land 0.003)  r 0.79 | MAE river 0.006 ice 0.007 snow 0.027 land 0.028
+      cnn    2024-04-21: channel MAE 0.012, on river cells 0.132
+      cnn    2023-05-05: channel MAE 0.129, on river cells 0.272
+      cnn    2026-03-26: channel MAE 0.025, on river cells 0.141
+      cnn    2024-06-22: channel MAE 0.016, on river cells 0.123
+      cnn    2023-07-24: channel MAE 0.002, on river cells 0.065
+      cnn    2024-09-02: channel MAE 0.004, on river cells 0.050
+      cnn    2026-08-01: channel MAE 0.004, on river cells 0.073
+      cnn    BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.039
+      cnn    BLIND 2023-10-04: checked cells (3227) channel MAE 0.056, on river cells 0.197 | all cells vs reference map (9920) 0.040
+    (train channel MAE 0.009, overfitting check)
+
+-- seed 4: 2024-04-21 train 2520 (160 river/ice), test 838 (53 river/ice); 2023-05-05 train 966 (307 river/ice), test 168 (59 river/ice); 2026-03-26 train 6926 (937 river/ice), test 1621 (167 river/ice); 2024-06-22 train 8333 (1047 river/ice), test 1937 (184 river/ice); 2023-07-24 train 7485 (194 river/ice), test 1719 (35 river/ice); 2024-09-02 train 7024 (419 river/ice), test 1645 (96 river/ice); 2026-08-01 train 7064 (281 river/ice), test 1641 (55 river/ice)
+    mean   channel MAE 0.032 (on river cells 0.224, false channel on land 0.018)  r nan | MAE river 0.016 ice 0.017 snow 0.193 land 0.215
+      mean   2024-04-21: channel MAE 0.045, on river cells 0.451
+      mean   2023-05-05: channel MAE 0.162, on river cells 0.429
+      mean   2026-03-26: channel MAE 0.042, on river cells 0.256
+      mean   2024-06-22: channel MAE 0.038, on river cells 0.234
+      mean   2023-07-24: channel MAE 0.019, on river cells 0.096
+      mean   2024-09-02: channel MAE 0.019, on river cells 0.040
+      mean   2026-08-01: channel MAE 0.019, on river cells 0.056
+      mean   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.041
+      mean   BLIND 2023-10-04: checked cells (3227) channel MAE 0.054, on river cells 0.187 | all cells vs reference map (9920) 0.037
+    rf     channel MAE 0.018 (on river cells 0.153, false channel on land 0.008)  r 0.71 | MAE river 0.009 ice 0.010 snow 0.062 land 0.066
+      rf     2024-04-21: channel MAE 0.018, on river cells 0.207
+      rf     2023-05-05: channel MAE 0.126, on river cells 0.279
+      rf     2026-03-26: channel MAE 0.037, on river cells 0.189
+      rf     2024-06-22: channel MAE 0.019, on river cells 0.151
+      rf     2023-07-24: channel MAE 0.008, on river cells 0.111
+      rf     2024-09-02: channel MAE 0.007, on river cells 0.044
+      rf     2026-08-01: channel MAE 0.009, on river cells 0.075
+      rf     BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.051
+      rf     BLIND 2023-10-04: checked cells (3227) channel MAE 0.072, on river cells 0.171 | all cells vs reference map (9920) 0.061
+    static channel MAE 0.007 (on river cells 0.098, false channel on land 0.001)  r 0.82 | MAE river 0.013 ice 0.008 snow 0.106 land 0.111
+      static 2024-04-21: channel MAE 0.022, on river cells 0.338
+      static 2023-05-05: channel MAE 0.055, on river cells 0.155
+      static 2026-03-26: channel MAE 0.009, on river cells 0.087
+      static 2024-06-22: channel MAE 0.007, on river cells 0.077
+      static 2023-07-24: channel MAE 0.003, on river cells 0.066
+      static 2024-09-02: channel MAE 0.003, on river cells 0.030
+      static 2026-08-01: channel MAE 0.003, on river cells 0.048
+      static BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.009
+      static BLIND 2023-10-04: checked cells (3227) channel MAE 0.016, on river cells 0.070 | all cells vs reference map (9920) 0.011
+  unet: width 16, 118,020 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.3438  (0 s)
+    step   300  train loss 0.1288  (21 s)
+    step   600  train loss 0.1131  (34 s)
+    step   900  train loss 0.1118  (49 s)
+    step  1200  train loss 0.0983  (68 s)
+    step  1500  train loss 0.0958  (89 s)
+    unet   channel MAE 0.010 (on river cells 0.122, false channel on land 0.002)  r 0.85 | MAE river 0.005 ice 0.006 snow 0.026 land 0.027
+      unet   2024-04-21: channel MAE 0.015, on river cells 0.209
+      unet   2023-05-05: channel MAE 0.077, on river cells 0.207
+      unet   2026-03-26: channel MAE 0.022, on river cells 0.171
+      unet   2024-06-22: channel MAE 0.011, on river cells 0.094
+      unet   2023-07-24: channel MAE 0.002, on river cells 0.073
+      unet   2024-09-02: channel MAE 0.004, on river cells 0.041
+      unet   2026-08-01: channel MAE 0.003, on river cells 0.062
+      unet   BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.036
+      unet   BLIND 2023-10-04: checked cells (3227) channel MAE 0.058, on river cells 0.189 | all cells vs reference map (9920) 0.038
+    (train channel MAE 0.009, overfitting check)
+  unetpp: width 16, 129,396 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.4240  (0 s)
+    step   300  train loss 0.1271  (30 s)
+    step   600  train loss 0.1154  (60 s)
+    step   900  train loss 0.0997  (90 s)
+    step  1200  train loss 0.0976  (120 s)
+    step  1500  train loss 0.0937  (150 s)
+    unetpp channel MAE 0.011 (on river cells 0.117, false channel on land 0.003)  r 0.86 | MAE river 0.006 ice 0.005 snow 0.025 land 0.028
+      unetpp 2024-04-21: channel MAE 0.017, on river cells 0.208
+      unetpp 2023-05-05: channel MAE 0.081, on river cells 0.198
+      unetpp 2026-03-26: channel MAE 0.018, on river cells 0.138
+      unetpp 2024-06-22: channel MAE 0.013, on river cells 0.112
+      unetpp 2023-07-24: channel MAE 0.003, on river cells 0.075
+      unetpp 2024-09-02: channel MAE 0.005, on river cells 0.039
+      unetpp 2026-08-01: channel MAE 0.004, on river cells 0.065
+      unetpp BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.048
+      unetpp BLIND 2023-10-04: checked cells (3227) channel MAE 0.049, on river cells 0.170 | all cells vs reference map (9920) 0.031
+    (train channel MAE 0.009, overfitting check)
+  cnn: width 16, 29,604 parameters, 1500 steps, lr 0.002
+    step     1  train loss 1.3538  (0 s)
+    step   300  train loss 0.1101  (21 s)
+    step   600  train loss 0.1032  (41 s)
+    step   900  train loss 0.0997  (62 s)
+    step  1200  train loss 0.0951  (82 s)
+    step  1500  train loss 0.0954  (102 s)
+    cnn    channel MAE 0.010 (on river cells 0.114, false channel on land 0.003)  r 0.86 | MAE river 0.005 ice 0.005 snow 0.024 land 0.026
+      cnn    2024-04-21: channel MAE 0.015, on river cells 0.176
+      cnn    2023-05-05: channel MAE 0.087, on river cells 0.221
+      cnn    2026-03-26: channel MAE 0.018, on river cells 0.136
+      cnn    2024-06-22: channel MAE 0.012, on river cells 0.106
+      cnn    2023-07-24: channel MAE 0.003, on river cells 0.079
+      cnn    2024-09-02: channel MAE 0.005, on river cells 0.041
+      cnn    2026-08-01: channel MAE 0.003, on river cells 0.050
+      cnn    BLIND 2023-04-19: checked cells (0) channel MAE   -  , on river cells   -   | all cells vs reference map (10125) 0.036
+      cnn    BLIND 2023-10-04: checked cells (3227) channel MAE 0.059, on river cells 0.189 | all cells vs reference map (9920) 0.036
+    (train channel MAE 0.009, overfitting check)
+
+  TEST channel MAE, mean +- sd over seeds (lower is better):
+    mean    0.033 +- 0.002  (n=5)   2024-04-21: 0.040   2023-05-05: 0.181   2026-03-26: 0.045   2024-06-22: 0.040   2023-07-24: 0.019   2024-09-02: 0.020   2026-08-01: 0.019
+    rf      0.019 +- 0.001  (n=5)   2024-04-21: 0.015   2023-05-05: 0.129   2026-03-26: 0.038   2024-06-22: 0.021   2023-07-24: 0.008   2024-09-02: 0.007   2026-08-01: 0.009
+    static  0.007 +- 0.001  (n=5)   2024-04-21: 0.015   2023-05-05: 0.062   2026-03-26: 0.009   2024-06-22: 0.007   2023-07-24: 0.003   2024-09-02: 0.004   2026-08-01: 0.003
+    unet    0.012 +- 0.001  (n=5)   2024-04-21: 0.015   2023-05-05: 0.098   2026-03-26: 0.023   2024-06-22: 0.014   2023-07-24: 0.003   2024-09-02: 0.005   2026-08-01: 0.004
+    unetpp  0.012 +- 0.001  (n=5)   2024-04-21: 0.013   2023-05-05: 0.093   2026-03-26: 0.022   2024-06-22: 0.014   2023-07-24: 0.003   2024-09-02: 0.006   2026-08-01: 0.004
+    cnn     0.011 +- 0.001  (n=5)   2024-04-21: 0.011   2023-05-05: 0.098   2026-03-26: 0.022   2024-06-22: 0.014   2023-07-24: 0.003   2024-09-02: 0.005   2026-08-01: 0.004
+
+  BLIND 2023-04-19 (never trained on), channel MAE mean over seeds:
+    model    checked cells   on river cells   false ch. on land | all cells vs map
+    mean            -              -                -      | 0.041
+    rf              -              -                -      | 0.049
+    static          -              -                -      | 0.009
+    unet            -              -                -      | 0.050
+    unetpp          -              -                -      | 0.047
+    cnn             -              -                -      | 0.035
+
+  BLIND 2023-10-04 (never trained on), channel MAE mean over seeds:
+    model    checked cells   on river cells   false ch. on land | all cells vs map
+    mean          0.054          0.188            0.017    | 0.037
+    rf            0.072          0.173            0.045    | 0.061
+    static        0.016          0.070            0.001    | 0.011
+    unet          0.060          0.178            0.028    | 0.044
+    unetpp        0.055          0.177            0.022    | 0.038
+    cnn           0.057          0.192            0.021    | 0.037
+
+  saved in unet\runs\exp04_noisy_g08; runs/INDEX.csv updated
